@@ -1,8 +1,8 @@
 # Work Management Playbook
 
 Free Work Management playbook skill: give it to Meta Muse, Grok Bot or
-Claude Code and your agent builds it for you: Project, Project Member,
-Project Section, Status Workflow, and more.
+Claude Code and your agent builds it for you: Task, Tag, Project, Team, and
+more.
 
 Run every team's projects and tasks in one place, from first request to
 finished work. Your agent builds it as a module on
@@ -13,19 +13,20 @@ records, rules and permissions are yours.
 
 ## What you get
 
-A working Work Management module. The common setup includes Projects and
-tasks, Templates and recurring work, Schedule and dependencies, Work
-requests, Project status updates.
+A working Work Management module. The common setup includes Tasks, Projects,
+Teams, Project phases, Team-specific workflows, Recurring tasks, Milestones,
+Project templates, Task checklists, Work requests, Task dependencies.
 
-Common setup entities: Project, Project Member, Project Section, Status
-Workflow, Task, Task Status, Team, Team Member, Project Template, Recurring
-Task, Template Task, Task Dependency, Request Form, Project Status Update,
-Work Request.
+Common setup entities: Task, Tag, Project, Team, Team Member, Project Phase,
+Workflow, Workflow Stage, Recurring Task, Milestone, Project Template,
+Template Task, Checklist Item, Work Request, Department, Task Dependency.
 
-Also available in the questionnaire: Portfolios, Approvals, Time tracking.
+Also available in the questionnaire: Request forms with own questions,
+Approvals, Portfolios, Project members and roles, Client projects, Time
+tracking, Sprints, Goals.
 
 We recommend a short questionnaire first, so the setup fits your
-company. Or your agent can implement the common answers. If a module
+company. Or your agent can implement the common setup. If a module
 like this already exists, it extends it instead of rebuilding.
 
 ## Install
@@ -50,7 +51,7 @@ Build my Work Management module with Semantius.
 
 Your agent checks what already exists on your Semantius instance. We
 recommend a short questionnaire first, so the setup fits your company.
-Or your agent can implement the common answers. Then it shows the
+Or your agent can implement the common setup. Then it shows the
 entity list and builds it. You need a Semantius instance; the free tier is
 enough to start.
 
