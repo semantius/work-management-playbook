@@ -20,7 +20,7 @@ import { spawnSync } from "node:child_process";
 
 const MODULE_NAME = "Work Management";
 const MODULE_SLUG = "work-management";
-const KEY_ENTITIES: string[] = ["Task","Tag","Project","Team","Team Member","Project Phase","Workflow","Workflow Stage","Recurring Task","Milestone","Project Template","Template Task","Checklist Item","Work Request","Department","Task Dependency","Form Question","Request Answer","Request Form","Approval","Portfolio","Project Member","Client","Time Entry","Sprint","Goal"];
+const KEY_ENTITIES: string[] = ["Task","Project","Team","Team Member","Project Status Update","Milestone","Project Template","Template Task","Work Request","Department","Request Type","Project Phase","Recurring Task","Approval","Project Member","Tag","Task Dependency","Checklist Item","Portfolio","Time Entry","Goal"];
 
 type Module = { id: number; module_name: string; module_slug: string };
 type Entity = {
