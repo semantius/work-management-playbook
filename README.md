@@ -1,8 +1,8 @@
 # Work Management Playbook
 
 Free Work Management playbook skill: give it to Meta Muse, Grok Bot or
-Claude Code and your agent builds it for you: Task, Project, Team, Team
-Member, and more.
+Claude Code and your agent builds it for you: Tasks, Projects, Team Members,
+Teams, and more.
 
 Run every team's projects and tasks in one place, from first request to
 finished work. Your agent builds it as a module on
@@ -13,16 +13,16 @@ records, rules and permissions are yours.
 
 ## What you get
 
-A working Work Management module. The common setup includes Task tracking,
-Project tracking, Teams, Project status updates, Milestones, Project
-templates, Work requests, Project phases, Recurring tasks.
+A working Work Management module. The common setup includes Tasks, Projects,
+Teams, Milestones, Project phases, Project status updates, Project
+templates, Recurring tasks, Work requests, Project members.
 
-Common setup entities: Task, Project, Team, Team Member, Project Status
-Update, Milestone, Project Template, Template Task, Work Request,
-Department, Request Type, Project Phase, Recurring Task.
+Common setup entities: Tasks, Projects, Team Members, Teams, Milestones,
+Project Phases, Status Updates, Project Templates, Template Tasks, Recurring
+Tasks, Work Requests, Project Members.
 
-Also available in the questionnaire: Approvals, Project members and roles,
-Tags, Task dependencies, Task checklists, Portfolios, Time tracking, Goals.
+Also available in the questionnaire: Approvals, Task dependencies,
+Checklists, Tags, Time tracking, Departments, Goals, Portfolios.
 
 We recommend a short questionnaire first, so the setup fits your
 company. Or your agent can implement the common setup. If a module

@@ -3,11 +3,11 @@ name: work-management-playbook
 description: >-
   Build a free Work Management module on Semantius. Use for requests to build
   a Work Management, project management, task management or project tracking
-  system, in any wording. Typical entities: Task, Project, Team, Team Member,
-  Project Status Update, Milestone, Project Template, Template Task, Work
-  Request, Department, Request Type, Project Phase, Recurring Task.
-  Agent-first system of record: entities, relationships, roles, permissions,
-  rules and business logic, from a data model driven by metadata.
+  system, in any wording. Typical entities: Tasks, Projects, Team Members,
+  Teams, Milestones, Project Phases, Status Updates, Project Templates,
+  Template Tasks, Recurring Tasks, Work Requests, Project Members. Agent-first
+  system of record: entities, relationships, roles, permissions, rules and
+  business logic, from a data model driven by metadata.
 ---
 
 # Work Management Playbook
@@ -27,49 +27,30 @@ against the user's instance.
 
 **Core:**
 
-- Task tracking. Entities: Task. Enums: Task Type.
-- Project tracking. Entities: Project.
+- Tasks. Entities: Tasks. Enums: Task Priority, Task Type.
+- Projects. Entities: Projects. Enums: Project Type.
 
 **Common:**
 
-- Teams. Entities: Team, Team Member.
-- Project status updates. Entities: Project Status Update.
-- Milestones. Entities: Milestone.
-- Project templates. Entities: Project Template, Template Task.
-- Work requests. Entities: Work Request, Department, Request Type, Team.
-- Project phases. Entities: Project Phase.
-- Recurring tasks. Entities: Recurring Task.
+- Teams. Entities: Team Members, Teams.
+- Milestones. Entities: Milestones, Projects.
+- Project phases. Entities: Project Phases, Projects.
+- Project status updates. Entities: Status Updates, Projects.
+- Project templates. Entities: Project Templates, Template Tasks, Projects.
+- Recurring tasks. Entities: Recurring Tasks.
+- Work requests. Entities: Work Requests. Enums: Request Type.
+- Project members. Entities: Project Members, Projects. Enums: Project Role.
 
 **Also available:**
 
-- Approvals. Entities: Approval.
-- Project members and roles. Entities: Project Member. Enums: Project Role.
-- Tags. Entities: Tag.
-- Task dependencies. Entities: Task Dependency.
-- Task checklists. Entities: Checklist Item.
-- Portfolios. Entities: Portfolio.
-- Time tracking. Entities: Time Entry. Enums: Time Category.
-- Goals. Entities: Goal.
-
-**Automations and requirements (not part of the build):**
-
-What has to happen besides people entering records. An integration brings
-data from another system or sends it there. An automation repeats, or
-follows from a change in another record. A feature with either works without
-it, with records entered by hand. A requirement is a tool that Semantius
-does not have, and without it the feature does nothing. Set none of them up
-during the build. Step 5 writes them down for the user.
-
-- Project templates: automation, when a project starts from a template,
-  create its tasks with their dates.
-- Work requests: automation, when a request is accepted, create the task
-  or project for it.
-- Recurring tasks: automation, create the next task when its date in the
-  schedule comes.
-- Approvals: automation, when an approval is decided, move the task to its
-  next status.
-- Task dependencies: automation, when a task moves, move the dates of the
-  tasks that wait for it.
+- Approvals. Entities: Approvals.
+- Task dependencies. Entities: Task Dependencies. Enums: Dependency Type.
+- Checklists. Entities: Checklist Items.
+- Tags. Entities: Tags.
+- Time tracking. Entities: Time Entries. Enums: Time Category.
+- Departments. Entities: Departments.
+- Goals. Entities: Goals, Projects.
+- Portfolios. Entities: Portfolios, Projects.
 
 **On request:**
 
@@ -78,48 +59,45 @@ the user that they exist. Show the whole list when the user wants to see it.
 When the user asks for one, in the initial request or later, build it with
 these entities as the starting point. Reuse the ones the module already has.
 
-- Project budgets. Entities: Project Budget Line, Project Expense.
-- Project risks. Entities: Project Risk.
-- Project issues. Entities: Project Issue.
-- Workload planning. Entities: Holiday, Resource Allocation, Time Off,
-  Work Capacity.
-- Custom workflows. Entities: Workflow, Workflow Stage.
-- Customer projects. Entities: Customer.
-- Shared task assignments. Entities: Task Assignment.
-- Work by department. Entities: Department.
-- Sprints. Entities: Sprint.
-- Task templates. Entities: Task Template.
-- Decision log. Entities: Project Decision.
-- Meetings and action items. Entities: Meeting.
-- Project change requests. Entities: Change Request.
-- Timesheet approval. Entities: Time Entry, Timesheet.
-- Key results. Entities: Goal, Key Result.
-- Deliverable versions. Entities: Deliverable, Deliverable Version.
-- Deliverables. Entities: Deliverable.
-- Goal check-ins. Entities: Goal, Goal Check-In.
-- Labor rates. Entities: Labor Rate, Time Entry.
-- Multi-step approvals. Entities: Approval, Approval Route, Approval Route
-  Step.
-- Proofing. Entities: Deliverable, Deliverable Review, Deliverable
-  Version.
-- Project prioritization. Entities: Project Score, Scoring Criterion.
-- Request scoring. Entities: Request Score, Scoring Criterion, Work
-  Request.
-- Schedule baselines. Entities: Baseline Task, Project Baseline.
-- Tasks in several projects. Entities: Project Phase, Project Task.
-- Staffing by job role. Entities: Job Role, Placeholder Resource.
-- Holiday calendars. Entities: Holiday, Work Schedule.
-- Reusable checklists. Entities: Checklist Item, Checklist Template,
-  Checklist Template Item.
-- Lessons learned. Entities: Lesson Learned.
-- Skills. Entities: Person Skill, Skill.
-- Equipment booking. Entities: Equipment, Equipment Booking.
-- Weighted goal contributions. Entities: Goal, Goal Contribution.
-- Approvals by several people. Entities: Approval, Approval Decision.
-- Customer contacts. Entities: Contact, Customer.
-- Goal periods. Entities: Goal, Goal Period.
-- Meeting agendas. Entities: Agenda Item, Meeting.
-- Meeting attendees. Entities: Meeting, Meeting Attendee.
+- Client projects. Entities: Clients, Projects.
+- Project budgets. Entities: Budget Items, Project Expenses, Projects.
+- Project risks. Entities: Projects, Risks.
+- Task assignments. Entities: Task Assignments.
+- Workload planning. Entities: Projects, Resource Allocations, Work
+  Schedules.
+- Workspaces. Entities: Workspaces.
+- Custom workflows. Entities: Workflow Stages, Workflows.
+- Project issues. Entities: Issues, Projects.
+- Time off. Entities: Time Off.
+- Task templates. Entities: Task Templates.
+- Sprints. Entities: Sprints.
+- Timesheets. Entities: Time Entries, Timesheets.
+- Change requests. Entities: Change Requests, Projects.
+- Company holidays. Entities: Holidays.
+- Hourly rates. Entities: Hourly Rates, Job Roles, Time Entries.
+- Key results. Entities: Goals, Key Results.
+- Meetings. Entities: Agenda Items, Meetings.
+- Project decisions. Entities: Project Decisions, Projects.
+- Request forms. Entities: Form Answers, Form Questions, Request Forms,
+  Work Requests.
+- Goal check-ins. Entities: Goal Check-ins, Goals.
+- Proofing. Entities: Proof Reviews, Proof Versions, Proofs.
+- Approval processes. Entities: Approval Processes, Approval Steps,
+  Approvals.
+- Checklist templates. Entities: Checklist Items, Checklist Template
+  Items, Checklist Templates.
+- Deliverables. Entities: Deliverables, Projects.
+- Job roles. Entities: Job Roles, Projects, Resource Allocations.
+- Project proposals. Entities: Project Proposals.
+- Project baselines. Entities: Baseline Tasks, Project Baselines,
+  Projects.
+- Lessons learned. Entities: Lessons Learned, Projects.
+- Project scoring. Entities: Project Scores, Projects, Scoring Criteria.
+- Employee skills. Entities: Employee Skills, Skills.
+- Employees. Entities: Employees.
+- Meeting attendees. Entities: Meeting Attendees, Meetings.
+- Multiple scorecards. Entities: Project Scores, Projects, Scorecards,
+  Scoring Criteria.
 
 **Related domains:**
 
@@ -128,17 +106,51 @@ with the entities it shares with this playbook. A shared entity may already
 exist on the instance, also under another name: look for it first and link
 to it.
 
-- Human Resources (Department, Holiday, Job Role, Skill, Time Off, Work
-  Schedule)
-- Accounting (Contact, Customer, Department, Equipment, Job Role)
-- Customer Relationship Management (Contact, Customer, Department)
-- IT Service Management (Contact, Customer, Department, Equipment,
-  Holiday, Skill, Time Off, Work Schedule)
-- Software Development Management
+- Accounting (Clients, Departments, Employees)
+- Human Resources (Departments, Employees, Holidays)
+- Customer Relationship Management (Clients, Employees)
+- IT Service Management (Clients, Departments, Employees, Holidays)
+- Software Development
 - Knowledge Management
+- Team Messaging
 
-Similar products: Asana, ClickUp, monday.com, Smartsheet, Wrike,
-Teamwork.com, Microsoft Planner.
+Similar products: Asana, ClickUp, monday.com, Smartsheet, Wrike, Adobe
+Workfront.
+
+**Implementation notes (not part of the build):**
+
+What systems of this kind can do with these entities beyond keeping their
+records, such as exchanging data with another system, the most used first.
+The module works without it, with records entered by hand. A note belongs to
+all the entities it names: when one of them is not built, because the user
+left out its feature or the entity, the note is dropped too. Set none of it
+up during the build, and do not ask about it. Step 5 writes it down for the
+user.
+
+- Creation of recurring tasks (Recurring Tasks, Tasks): Create the next
+  task of a routine by itself when its date comes.
+- Calendar sync (Milestones, Tasks): Show tasks and milestones with their
+  dates in Google Calendar or Outlook.
+- Tasks from chat (Tasks): Create a task from a message in Slack or
+  Microsoft Teams.
+- Tasks from email (Tasks): Turn an email sent or forwarded to the system
+  into a task.
+- Comments placed on images and videos (Approvals): Let reviewers place
+  comments on a spot in an image, document or video they are asked to
+  approve.
+- Automatic meeting notes (Meetings, Tasks): Join a video call, record it,
+  and write the notes and transcript of the meeting.
+- Send hours and expenses to accounting or payroll (Project Expenses, Time
+  Entries): Send approved hours and project expenses to the accounting or
+  payroll system.
+- Public request form (Work Requests): Take in work requests through a web
+  form that people without an account can fill in.
+- Sync with software development tools (Tasks): Exchange tasks and their
+  state with a development tool such as Jira or GitHub.
+- Time off from HR (Resource Allocations): Take approved absences from the
+  HR system so that nobody is planned while away.
+- Projects from won deals (Clients, Projects): Create a project when a
+  deal is won in the sales system.
 
 Requirements, checked first in step 1. Nothing is built before
 they are met. Anything missing is offered together, not one
@@ -212,16 +224,16 @@ up front.
    Then ask upfront: "We recommend a short questionnaire first, so the setup
    fits your company. Or we can implement the common setup now." In the same
    message, tell the user what else is possible: "On request we can also add
-   Project budgets, Project risks, Project issues, Workload planning, Custom
-   workflows and 32 more. Just ask if you want to see the full list." This
-   is information, not a question.
+   Client projects, Project budgets, Project risks, Task assignments,
+   Workload planning and 28 more. Just ask if you want to see the full
+   list." This is information, not a question.
 
    If the user chooses the common setup, or gives no preference, include the
-   core features and the common features (Teams, Project status updates,
-   Milestones, Project templates, Work requests, Project phases, Recurring
-   tasks), and apply any feature choices already named in the request. Also
-   available features (Approvals, Project members and roles, Tags, Task
-   dependencies, Task checklists, Portfolios, Time tracking, Goals) are
+   core features and the common features (Teams, Milestones, Project phases,
+   Project status updates, Project templates, Recurring tasks, Work
+   requests, Project members), and apply any feature choices already named
+   in the request. Also available features (Approvals, Task dependencies,
+   Checklists, Tags, Time tracking, Departments, Goals, Portfolios) are
    included only when the request or questionnaire chooses them.
 
    If the user chooses the questionnaire, ask which features to include, in
@@ -259,15 +271,16 @@ up front.
    the verification run that produces them.
 
    Before that response, write `work-management-automations-requirements.md`
-   for the included features listed under "Automations and requirements", in
-   the folder you work in, or hand it to the user as a file when there is
-   none. For each one: the kind, what has to happen, which entities it
-   writes to, how the work is done by hand until then, and what is to be
-   decided (the tool, the connection, how often). Set nothing up and ask
-   nothing. When no included feature is listed there, write no file.
+   with the implementation notes whose entities are all in the module now,
+   in the folder you work in, or hand it to the user as a file when there is
+   none. Leave out every note with an entity that was not built. For each
+   one: what has to happen, the entities it works with, how the work is done
+   by hand until then, and what is to be decided (the tool, the connection,
+   how often). Set nothing up and ask nothing. When no note is left, write
+   no file.
 
    After the counts, tell the user in one sentence where the file is and
-   that the module works without the integrations and automations.
+   that the module works without it.
 
    The user can have any of them set up later, in a separate session, or
    connect it with a tool such as Zapier. When you are asked to, pick the
